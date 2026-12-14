@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### 2026-12-14 — Documentation audit remediation
+
+- Added implementation-status authority, Agent active-work register, and initial Kernel JSON schemas.
+- Aligned root folder maps and corrected stale repository-status wording.
+
+### 2026-12-14 — Final shared-branch policy
+
+- Removed the separate Agent branch model.
+- Defined `wip` as the shared ongoing human and Agent development branch.
+- Defined `main` as the latest approved integrated working code.
+
 ### 2026-12-14 — Multi-Agent work policy
 
 - Added shared `wip` branch, Agent-folder, coordination, reporting, and review rules.

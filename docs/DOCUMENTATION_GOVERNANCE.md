@@ -5,6 +5,7 @@
 | Repository entry/rules | `repo_pari_wip.txt` |
 | Folder map | `INDEX.txt` |
 | Architecture | `ARCHITECTURE.md` |
+| Actual implementation status | `IMPLEMENTATION_STATUS.md` |
 | Purpose and scope | `docs/VISION.md` |
 | Delivery work | `docs/ROADMAP.md` |
 | Versions/releases | `docs/VERSION_POLICY.md`, `docs/BRANCH_AND_RELEASE_POLICY.md` |

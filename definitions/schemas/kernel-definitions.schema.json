@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pari.v12.kernel-definitions",
+  "title": "Pari V12 Kernel Definitions",
+  "oneOf": [
+    { "$ref": "#/$defs/request" },
+    { "$ref": "#/$defs/command" },
+    { "$ref": "#/$defs/action" },
+    { "$ref": "#/$defs/plugin" },
+    { "$ref": "#/$defs/rule" },
+    { "$ref": "#/$defs/flow" },
+    { "$ref": "#/$defs/result" }
+  ],
+  "$defs": {
+    "identifier": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]*$" },
+    "request": {
+      "type": "object",
+      "required": ["type", "request_id", "command_id", "actor_id", "channel", "input"],
+      "properties": {
+        "type": { "const": "definition_request" },
+        "request_id": { "$ref": "#/$defs/identifier" },
+        "command_id": { "$ref": "#/$defs/identifier" },
+        "actor_id": { "$ref": "#/$defs/identifier" },
+        "channel": { "enum": ["ui", "mcp", "agent", "cli", "host"] },
+        "target": { "type": "object" },
+        "input": { "type": "object" },
+        "context": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "command": {
+      "type": "object",
+      "required": ["type", "id", "plugin_id", "action_id"],
+      "properties": {
+        "type": { "const": "definition_command" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "plugin_id": { "$ref": "#/$defs/identifier" },
+        "action_id": { "$ref": "#/$defs/identifier" },
+        "authority_policy_id": { "$ref": "#/$defs/identifier" }
+      },
+      "additionalProperties": true
+    },
+    "action": {
+      "type": "object",
+      "required": ["type", "id", "plugin_id"],
+      "properties": {
+        "type": { "const": "definition_action" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "plugin_id": { "$ref": "#/$defs/identifier" }
+      },
+      "additionalProperties": true
+    },
+    "plugin": {
+      "type": "object",
+      "required": ["type", "id", "metadata"],
+      "properties": {
+        "type": { "const": "definition_plugin" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "metadata": { "type": "object", "required": ["name", "version", "status"] },
+        "dependencies": { "type": "array", "items": { "$ref": "#/$defs/identifier" } }
+      },
+      "additionalProperties": true
+    },
+    "rule": {
+      "type": "object",
+      "required": ["type", "id", "rule_type"],
+      "properties": {
+        "type": { "const": "definition_rule" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "rule_type": { "$ref": "#/$defs/identifier" }
+      },
+      "additionalProperties": true
+    },
+    "flow": {
+      "type": "object",
+      "required": ["type", "id", "steps"],
+      "properties": {
+        "type": { "const": "definition_flow" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "steps": { "type": "array", "minItems": 1 }
+      },
+      "additionalProperties": true
+    },
+    "result": {
+      "type": "object",
+      "required": ["type", "request_id", "status"],
+      "properties": {
+        "type": { "const": "definition_result" },
+        "request_id": { "$ref": "#/$defs/identifier" },
+        "status": { "enum": ["completed", "blocked", "failed", "pending_approval"] }
+      },
+      "additionalProperties": true
+    }
+  }
+}

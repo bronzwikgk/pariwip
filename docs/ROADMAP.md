@@ -8,7 +8,8 @@
 
 ## Phase 1 — Kernel proof
 
-- [ ] Request/result/audit schemas.
+- [x] Initial request/command/action/plugin/rule/flow/result schemas.
+- [ ] Audit, capability, authority-policy, and error schemas.
 - [ ] Command, action, capability, and authority registries.
 - [ ] JSON-only execution kernel.
 - [ ] Memory and local JSON adapter.

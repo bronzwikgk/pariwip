@@ -15,6 +15,8 @@ request -> validate -> resolve command -> check plugin/capability/authority
 
 `definition_request`, `definition_command`, `definition_action`, `definition_plugin`, `definition_capability`, `definition_authority_policy`, `definition_rule`, `definition_flow`, `definition_result`, `definition_audit_event`, and `definition_error`.
 
+Initial machine-readable shapes for request, command, action, plugin, rule, flow, and result are in `definitions/schemas/kernel-definitions.schema.json`. Runtime schema enforcement remains planned.
+
 ## Request minimum
 
 ```js

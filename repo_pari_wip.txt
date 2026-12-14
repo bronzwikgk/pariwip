@@ -21,9 +21,9 @@ from Pari WIP to Pari Live.
 
 Current status
 --------------
-This repository has been initialised and is currently empty except for Git and
-editor configuration. The current Git branch is named master. The intended
-working branch model below has not yet been created.
+This repository contains the approved-for-review Pari V12 documentation
+baseline. Runtime code has not started. The intended working branch model is
+main for approved integration and wip for ongoing human and Agent work.
 
 Branch rules
 ------------
@@ -32,12 +32,8 @@ main
   working changes in Pari WIP.
 
 wip
-  Optional unfinished or experimental work. Use it only when work should not
-  yet be mixed into main.
-
-agent
-  Optional Agent work branch. An Agent may commit and push here only when it
-  has explicit repository access and the work is ready for review.
+  Shared ongoing human and Agent development work. Unfinished, experimental,
+  and reviewed-in-progress work belongs here before approval for main.
 
 Do not develop directly in Pari Live.
 Do not force-push or delete a branch without an explicit recovery decision.
@@ -70,8 +66,7 @@ versions/
   material and a clean V12 Kernel-first implementation.
 
 applications/
-  Pari examples and future approved reference applications that consume a
-  pinned version.
+  Approved Pari reference applications that consume a pinned version.
 
 plugins/
   Reusable Pari plugins, such as pari.entity, pari.flow, pari.rules,
@@ -134,7 +129,7 @@ command, change, and audit records. It must not push to main, Pari Live,
 release, deploy, delete, move client data, change permissions, or publish
 without explicit authority.
 
-Multiple Agents work through the shared wip branch. Read
+All human and Agent development work starts in the shared wip branch. Read
 docs\MULTI_AGENT_WORK_POLICY.md for Agent folders, coordination, review, and
 main-branch rules.
 

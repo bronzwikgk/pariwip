@@ -1,0 +1,30 @@
+ACTIVE AGENT WORK REGISTER
+==========================
+
+Purpose
+-------
+This is the shared coordination register for work in the wip branch. An Agent
+must add an entry before editing a shared file and remove/archive its entry
+when the work is complete.
+
+Current work
+------------
+No active Agent work recorded.
+
+Entry format
+------------
+Agent role:
+Task or change ID:
+Files reserved:
+Started at:
+Expected completion:
+Status:
+Notes:
+
+Rules
+-----
+1. Do not reserve a file already reserved by another active Agent.
+2. Reserve only files required for the current task.
+3. Update status when blocked or complete.
+4. Completed work moves to the historical task/change record; do not use this
+   file as a permanent log.

@@ -5,12 +5,11 @@
 | Branch | Purpose |
 |---|---|
 | `main` | Latest integrated working code in Pari WIP |
-| `wip` | Optional unfinished or risky work |
-| `agent` | Optional Agent work awaiting review |
+| `wip` | Shared ongoing human and Agent development work |
 
-Use only `main` unless parallel/risky work genuinely needs separation. Short-lived backup branches may be created before major restructuring.
+All development begins in `wip`. Gitesh reviews accepted work and moves it to `main`. Short-lived backup branches may be created only before major restructuring.
 
-For shared human and Agent work, follow `MULTI_AGENT_WORK_POLICY.md`. Agents work through `wip` and do not create branches unless explicitly requested.
+For shared human and Agent work, follow `MULTI_AGENT_WORK_POLICY.md`. Agents work through `wip` and do not create separate branches unless explicitly requested.
 
 ## Release path
 

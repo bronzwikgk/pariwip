@@ -9,6 +9,8 @@
 
 Agents work from `wip`. They do not create additional branches unless Gitesh Kohli explicitly requests one. Agents do not edit `main` or Pari Live directly.
 
+Before editing shared files, Agents reserve them in `agents/ACTIVE_WORK.txt`.
+
 ## Agent folders
 
 ```text

@@ -9,6 +9,7 @@ INDEX.txt                 This file map.
 ARCHITECTURE.md           Target V12 structure and dependency direction.
 CHANGELOG.md              Material change history.
 AGENTS.md                 Mandatory instructions for AI Agents.
+IMPLEMENTATION_STATUS.md  Authoritative implemented/documented/not-started matrix.
 
 docs/
 -----
@@ -27,6 +28,14 @@ STORAGE_AND_ADAPTER_POLICY.md Local-first storage and host-adapter boundaries.
 QUALITY_AND_TEST_POLICY.md Required validation and evidence.
 MIGRATION_AND_COMPATIBILITY.md Version migration and compatibility policy.
 
+agents/
+-------
+ACTIVE_WORK.txt           Shared current Agent file/task reservation register.
+
+definitions/
+------------
+schemas/                  Machine-readable Kernel and future definition schemas.
+
 Future code folders
 -------------------
 kernel/                   Shared execution kernel.
@@ -34,6 +43,8 @@ definitions/              Schemas and declared configurations.
 plugins/                  Reusable Pari capability plugins.
 adapters/                 Storage adapters.
 hosts/                    Browser, Node.js, GAS, and Tauri hosts.
+versions/                 Deliberately imported/migrated framework version material.
+applications/             Approved Pari reference applications only.
 examples/                 Small proof applications.
 tests/                    Automated and fixture tests.
 archive/                  Explicitly retired material only.
