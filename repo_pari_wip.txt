@@ -130,7 +130,7 @@ release, deploy, delete, move client data, change permissions, or publish
 without explicit authority.
 
 All human and Agent development work starts in the shared wip branch. Read
-docs\MULTI_AGENT_WORK_POLICY.md for Agent folders, coordination, review, and
+docs\PARI_V12_MULTI_AGENT_WORK_POLICY.md for Agent folders, coordination, review, and
 main-branch rules.
 
 Validation and release rules

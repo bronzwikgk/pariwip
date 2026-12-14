@@ -1,4 +1,4 @@
-# Storage and Adapter Policy
+# Pari V12 Storage and Adapter Policy
 
 Pari is local-first. Definitions declare adapter, namespace/path, export, reset, backup, recovery, and capability limits.
 

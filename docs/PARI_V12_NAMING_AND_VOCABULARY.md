@@ -1,4 +1,14 @@
-# Naming and Vocabulary
+# Pari V12 Naming and Vocabulary
+
+## Documentation file convention
+
+Active Pari documentation uses `PARI_V<major>_<SUBJECT>.md`, in uppercase
+snake case. Example: `PARI_V12_EXECUTION_KERNEL_SPEC.md`.
+
+Repository control files are intentional exceptions: `README.md`, `AGENTS.md`,
+`INDEX.txt`, `CHANGELOG.md`, `ARCHITECTURE.md`, `IMPLEMENTATION_STATUS.md`, and
+`repo_pari_wip.txt`. They identify the repository rather than a versioned
+specification.
 
 ## Naming
 

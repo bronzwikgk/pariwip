@@ -13,20 +13,20 @@ IMPLEMENTATION_STATUS.md  Authoritative implemented/documented/not-started matri
 
 docs/
 -----
-VISION.md                 Purpose, users, problems, principles, and non-goals.
-ROADMAP.md                Staged delivery plan.
-VERSION_POLICY.md         V11 reference, V12 development, and Pari Live policy.
-BRANCH_AND_RELEASE_POLICY.md Branch use, validation, and release flow.
-MULTI_AGENT_WORK_POLICY.md Shared wip branch, Agent folders, coordination, and review rules.
-DOCUMENTATION_GOVERNANCE.md Documentation authorities and update discipline.
-EXECUTION_KERNEL_SPEC.md  Request, command, action, authority, audit, and executor contract.
-PLUGIN_SPEC.md            Plugin manifest, dependency, registration, and conformance contract.
-DEFINITION_FORMAT.md      JSON-first definition policy and natural-language parser boundary.
-NAMING_AND_VOCABULARY.md  Canonical names and controlled values.
-SEMANTIC_GUI_POLICY.md    Semantic HTML and CSS rules.
-STORAGE_AND_ADAPTER_POLICY.md Local-first storage and host-adapter boundaries.
-QUALITY_AND_TEST_POLICY.md Required validation and evidence.
-MIGRATION_AND_COMPATIBILITY.md Version migration and compatibility policy.
+PARI_V12_VISION.md                 Purpose, users, problems, principles, and non-goals.
+PARI_V12_ROADMAP.md                Staged delivery plan.
+PARI_V12_VERSION_POLICY.md         V11 reference, V12 development, and Pari Live policy.
+PARI_V12_BRANCH_AND_RELEASE_POLICY.md Branch use, validation, and release flow.
+PARI_V12_MULTI_AGENT_WORK_POLICY.md Shared wip branch, Agent folders, coordination, and review rules.
+PARI_V12_DOCUMENTATION_GOVERNANCE.md Documentation authorities and update discipline.
+PARI_V12_EXECUTION_KERNEL_SPEC.md  Request, command, action, authority, audit, and executor contract.
+PARI_V12_PLUGIN_SPEC.md            Plugin manifest, dependency, registration, and conformance contract.
+PARI_V12_DEFINITION_FORMAT.md      JSON-first definition policy and natural-language parser boundary.
+PARI_V12_NAMING_AND_VOCABULARY.md  Canonical names and controlled values.
+PARI_V12_SEMANTIC_GUI_POLICY.md    Semantic HTML and CSS rules.
+PARI_V12_STORAGE_AND_ADAPTER_POLICY.md Local-first storage and host-adapter boundaries.
+PARI_V12_QUALITY_AND_TEST_POLICY.md Required validation and evidence.
+PARI_V12_MIGRATION_AND_COMPATIBILITY.md Version migration and compatibility policy.
 
 agents/
 -------

@@ -1,4 +1,4 @@
-# Plugin Specification
+# Pari V12 Plugin Specification
 
 ## Purpose
 

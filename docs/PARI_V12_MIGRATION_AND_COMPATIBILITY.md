@@ -1,4 +1,4 @@
-# Migration and Compatibility
+# Pari V12 Migration and Compatibility
 
 | Category | Requirement |
 |---|---|

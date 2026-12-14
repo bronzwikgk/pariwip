@@ -1,4 +1,4 @@
-# Version Policy
+# Pari V12 Version Policy
 
 ## Pari WIP
 

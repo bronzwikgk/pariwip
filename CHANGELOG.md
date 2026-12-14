@@ -1,5 +1,11 @@
 # Pari WIP Changelog
 
+## 2026-12-14 — Documentation standardization
+
+- Renamed all active V12 specifications to the `PARI_V12_<SUBJECT>.md` convention.
+- Updated documentation authorities and cross-references.
+- Standardized `main` as the latest approved integrated working code.
+
 ## Unreleased
 
 ### 2026-12-14 — Documentation audit remediation

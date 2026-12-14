@@ -10,4 +10,4 @@
 8. Do not delete, publish, deploy, change permissions, move client data, or push to a protected branch without explicit authority.
 9. Update relevant documentation, tests, changelog, and status evidence with every material implementation change.
 10. State what is implemented, prototype, planned, blocked, or unverified. Never claim unsupported capability.
-11. Follow `docs/MULTI_AGENT_WORK_POLICY.md` for shared `wip` work, coordination, temporary files, and main-branch review.
+11. Follow `docs/PARI_V12_MULTI_AGENT_WORK_POLICY.md` for shared `wip` work, coordination, temporary files, and main-branch review.

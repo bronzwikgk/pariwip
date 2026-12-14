@@ -1,4 +1,4 @@
-# Semantic GUI Policy
+# Pari V12 Semantic GUI Policy
 
 Pari uses semantic HTML as its component foundation.
 
