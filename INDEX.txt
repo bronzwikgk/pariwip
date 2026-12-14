@@ -1,0 +1,39 @@
+PARI WIP INDEX
+==============
+
+Root files
+----------
+README.md                 Short entry point and scope.
+repo_pari_wip.txt         Simple-English repository operating guide.
+INDEX.txt                 This file map.
+ARCHITECTURE.md           Target V12 structure and dependency direction.
+CHANGELOG.md              Material change history.
+AGENTS.md                 Mandatory instructions for AI Agents.
+
+docs/
+-----
+VISION.md                 Purpose, users, problems, principles, and non-goals.
+ROADMAP.md                Staged delivery plan.
+VERSION_POLICY.md         V11 reference, V12 development, and Pari Live policy.
+BRANCH_AND_RELEASE_POLICY.md Branch use, validation, and release flow.
+MULTI_AGENT_WORK_POLICY.md Shared wip branch, Agent folders, coordination, and review rules.
+DOCUMENTATION_GOVERNANCE.md Documentation authorities and update discipline.
+EXECUTION_KERNEL_SPEC.md  Request, command, action, authority, audit, and executor contract.
+PLUGIN_SPEC.md            Plugin manifest, dependency, registration, and conformance contract.
+DEFINITION_FORMAT.md      JSON-first definition policy and natural-language parser boundary.
+NAMING_AND_VOCABULARY.md  Canonical names and controlled values.
+SEMANTIC_GUI_POLICY.md    Semantic HTML and CSS rules.
+STORAGE_AND_ADAPTER_POLICY.md Local-first storage and host-adapter boundaries.
+QUALITY_AND_TEST_POLICY.md Required validation and evidence.
+MIGRATION_AND_COMPATIBILITY.md Version migration and compatibility policy.
+
+Future code folders
+-------------------
+kernel/                   Shared execution kernel.
+definitions/              Schemas and declared configurations.
+plugins/                  Reusable Pari capability plugins.
+adapters/                 Storage adapters.
+hosts/                    Browser, Node.js, GAS, and Tauri hosts.
+examples/                 Small proof applications.
+tests/                    Automated and fixture tests.
+archive/                  Explicitly retired material only.

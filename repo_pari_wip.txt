@@ -1,0 +1,175 @@
+PARI WIP REPOSITORY
+===================
+
+Repository name
+---------------
+Pari WIP
+
+GitHub repository
+-----------------
+https://github.com/bronzwikgk/pariwip
+
+Purpose
+-------
+This is the private working repository for Pari. It contains ongoing design,
+documentation, prototypes, framework code, plugins, templates, tests, and
+experiments before they are reviewed for release.
+
+Pari Live is separate. Only validated and release-ready distribution code,
+release documentation, examples, manifests, and changelog entries should move
+from Pari WIP to Pari Live.
+
+Current status
+--------------
+This repository has been initialised and is currently empty except for Git and
+editor configuration. The current Git branch is named master. The intended
+working branch model below has not yet been created.
+
+Branch rules
+------------
+main
+  The latest integrated working code. It is the normal branch for reviewed
+  working changes in Pari WIP.
+
+wip
+  Optional unfinished or experimental work. Use it only when work should not
+  yet be mixed into main.
+
+agent
+  Optional Agent work branch. An Agent may commit and push here only when it
+  has explicit repository access and the work is ready for review.
+
+Do not develop directly in Pari Live.
+Do not force-push or delete a branch without an explicit recovery decision.
+
+Planned repository structure
+----------------------------
+README.md
+  Short public/internal introduction and run instructions.
+
+repo_pari_wip.txt
+  This simple repository guide. Read it first.
+
+INDEX.txt
+  File and folder map once source files exist.
+
+ARCHITECTURE.md
+  System modules, dependency direction, and major design decisions.
+
+CHANGELOG.md
+  Material change history.
+
+AGENTS.md
+  Mandatory instructions for AI Agents working in this repository.
+
+docs/
+  Detailed specifications, policies, decisions, and roadmaps.
+
+versions/
+  Versioned framework distributions, beginning with preserved V11 reference
+  material and a clean V12 Kernel-first implementation.
+
+applications/
+  Pari examples and future approved reference applications that consume a
+  pinned version.
+
+plugins/
+  Reusable Pari plugins, such as pari.entity, pari.flow, pari.rules,
+  pari.project, and pari.parser.
+
+templates/
+  Reusable application, organisation, people, process, and entity templates.
+
+adapters/
+  Storage and host adapters. Host-specific code must remain here.
+
+tests/
+  Syntax, schema, runtime, adapter, conformance, and application tests.
+
+examples/
+  Small learning and proof examples. Examples are not production applications.
+
+archive/
+  Preserved legacy material. Archived files are not active source of truth.
+
+Source-of-truth rules
+---------------------
+1. One active copy of each framework version exists in versions/.
+2. Applications consume a pinned version; they do not copy framework code.
+3. Definitions, code, documentation, tests, manifests, and changelog updates
+   must remain aligned.
+4. Experimental, legacy, and archived files must be labelled clearly.
+5. JSON definitions are the initial canonical configuration format.
+6. Natural language and visual editors may propose definitions, but they must
+   produce validated JSON before execution.
+
+Coding rules
+------------
+1. Use .js files for Pari runtime code, not .mjs.
+2. Use class-based architecture for framework ownership, state, and public
+   behaviour.
+3. Do not use Map, forEach, or arrow functions in Pari runtime source.
+4. Keep business definitions, values, and rules outside runtime classes.
+5. Do not embed arbitrary executable code, secrets, or host API calls in JSON
+   definitions.
+6. Ordinary Pari-generated markup must avoid CSS classes, div, and span.
+
+Execution-kernel direction
+--------------------------
+All future Pari interfaces should send declared requests to a shared execution
+kernel. The Kernel validates a request, resolves command/plugin/action/rule/
+flow definitions, checks authority and host capabilities, executes only
+registered handlers, and records an audit result.
+
+MCP, UI, Agent, CLI, Browser, Node.js, GAS, and Tauri are transport or host
+layers. They must not own hidden business execution logic.
+
+Agent rules
+-----------
+An Agent must read this file, AGENTS.md, INDEX.txt, architecture documents,
+and applicable definitions before changing code.
+
+An Agent may propose or create draft work only through declared project,
+command, change, and audit records. It must not push to main, Pari Live,
+release, deploy, delete, move client data, change permissions, or publish
+without explicit authority.
+
+Multiple Agents work through the shared wip branch. Read
+docs\MULTI_AGENT_WORK_POLICY.md for Agent folders, coordination, review, and
+main-branch rules.
+
+Validation and release rules
+----------------------------
+Before a change is considered ready, run relevant syntax, JSON/schema,
+definition, runtime, source-rule, and manual GUI checks. Record limitations.
+
+Before moving material to Pari Live, confirm version, changelog, documentation,
+tests, compatibility/migration effect, export/recovery guidance, and release
+authority.
+
+Security and data rules
+-----------------------
+Never commit passwords, tokens, private keys, recovery codes, personal data,
+or client-confidential data unless explicitly approved and protected by a
+documented policy. Store references to approved secret management instead.
+
+Current priorities
+------------------
+1. Establish the clean Pari WIP repository structure.
+2. Define Pari V12 Execution Kernel and Plugin specifications.
+3. Build the first minimal Kernel proof with JSON requests and local storage.
+4. Maintain V11 as a documented reference and migration source.
+5. Move only validated distribution material to Pari Live.
+
+Important links
+---------------
+Existing Pari workspace/reference: E:\man-machine\pari
+Existing V11 documentation: E:\man-machine\pari\versions\v11
+Existing V11 references may be consulted for migration learning only.
+
+Owner and review
+----------------
+Owner: Gitesh Kohli
+Last reviewed: 2026-12-14
+Next review: when the initial Pari WIP structure is created or branch policy
+changes.
