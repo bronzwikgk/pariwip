@@ -1,0 +1,26 @@
+{
+  "type": "definition_flow",
+  "id": "pari_project_delivery_flow",
+  "title": "Pari project six-stage delivery flow",
+  "purpose": "Provide one governed delivery path for all Pari project work.",
+  "stages": [
+    { "stage": "discover", "required_artifacts": ["request", "problem_statement", "context", "affected_areas"], "gate": "request_understood", "next_stage": "define" },
+    { "stage": "define", "required_artifacts": ["scope", "requirements", "acceptance_checks", "risks"], "gate": "scope_approved", "next_stage": "design" },
+    { "stage": "design", "required_artifacts": ["approach", "affected_files", "workflow_or_entity_design", "validation_plan"], "gate": "design_reviewed", "next_stage": "develop" },
+    { "stage": "develop", "required_artifacts": ["implementation_record", "validation_evidence", "limitations"], "gate": "acceptance_checks_pass", "next_stage": "deploy" },
+    { "stage": "deploy", "required_artifacts": ["commit", "push_or_save_record", "deployment_evidence"], "gate": "deployment_authorized", "next_stage": "deliver" },
+    { "stage": "deliver", "required_artifacts": ["user_notification", "outcome_summary", "next_action"], "gate": "delivery_recorded", "next_stage": "completed" }
+  ],
+  "profiles": [
+    { "work_type": "small_change", "required_stages": ["discover", "define", "develop", "deliver"] },
+    { "work_type": "documentation", "required_stages": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+    { "work_type": "runtime", "required_stages": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+    { "work_type": "plugin", "required_stages": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+    { "work_type": "gui", "required_stages": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+    { "work_type": "release", "required_stages": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+    { "work_type": "incident", "required_stages": ["discover", "develop", "deploy", "deliver"] },
+    { "work_type": "research", "required_stages": ["discover", "define", "deliver"] }
+  ],
+  "steps": ["discover", "define", "design", "develop", "deploy", "deliver"],
+  "status": "documented_not_executable"
+}

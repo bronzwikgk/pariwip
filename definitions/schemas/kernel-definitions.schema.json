@@ -9,6 +9,9 @@
     { "$ref": "#/$defs/plugin" },
     { "$ref": "#/$defs/rule" },
     { "$ref": "#/$defs/flow" },
+    { "$ref": "#/$defs/task" },
+    { "$ref": "#/$defs/stage_gate" },
+    { "$ref": "#/$defs/workflow_profile" },
     { "$ref": "#/$defs/result" }
   ],
   "$defs": {
@@ -78,6 +81,50 @@
         "type": { "const": "definition_flow" },
         "id": { "$ref": "#/$defs/identifier" },
         "steps": { "type": "array", "minItems": 1 }
+      },
+      "additionalProperties": true
+    },
+    "task": {
+      "type": "object",
+      "required": ["type", "id", "title", "stage", "work_type", "status"],
+      "properties": {
+        "type": { "const": "definition_task" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "title": { "type": "string", "minLength": 1 },
+        "stage": { "enum": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+        "work_type": { "enum": ["small_change", "documentation", "runtime", "plugin", "gui", "release", "incident", "research"] },
+        "status": { "enum": ["draft", "active", "blocked", "pending_approval", "completed", "cancelled"] },
+        "profile_id": { "$ref": "#/$defs/identifier" },
+        "scope": { "type": "object" },
+        "acceptance_checks": { "type": "array", "items": { "type": "string" } },
+        "approvals": { "type": "array", "items": { "type": "object" } },
+        "evidence": { "type": "array", "items": { "type": "object" } },
+        "change_log": { "type": "array", "items": { "type": "object" } }
+      },
+      "additionalProperties": true
+    },
+    "stage_gate": {
+      "type": "object",
+      "required": ["type", "id", "stage", "required_artifacts"],
+      "properties": {
+        "type": { "const": "definition_stage_gate" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "stage": { "enum": ["discover", "define", "design", "develop", "deploy", "deliver"] },
+        "required_artifacts": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "approval_required": { "type": "boolean" },
+        "next_stage": { "enum": ["discover", "define", "design", "develop", "deploy", "deliver", "completed"] }
+      },
+      "additionalProperties": true
+    },
+    "workflow_profile": {
+      "type": "object",
+      "required": ["type", "id", "work_type", "required_stages"],
+      "properties": {
+        "type": { "const": "definition_workflow_profile" },
+        "id": { "$ref": "#/$defs/identifier" },
+        "work_type": { "enum": ["small_change", "documentation", "runtime", "plugin", "gui", "release", "incident", "research"] },
+        "required_stages": { "type": "array", "minItems": 1, "items": { "enum": ["discover", "define", "design", "develop", "deploy", "deliver"] } },
+        "gate_ids": { "type": "array", "items": { "$ref": "#/$defs/identifier" } }
       },
       "additionalProperties": true
     },

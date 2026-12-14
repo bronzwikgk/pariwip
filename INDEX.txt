@@ -27,6 +27,7 @@ PARI_V12_SEMANTIC_GUI_POLICY.md    Semantic HTML and CSS rules.
 PARI_V12_STORAGE_AND_ADAPTER_POLICY.md Local-first storage and host-adapter boundaries.
 PARI_V12_QUALITY_AND_TEST_POLICY.md Required validation and evidence.
 PARI_V12_MIGRATION_AND_COMPATIBILITY.md Version migration and compatibility policy.
+PARI_V12_TASK_WORKFLOW_SPEC.md   Six-stage task workflow, stage gates, and profiles.
 
 agents/
 -------
@@ -35,6 +36,7 @@ ACTIVE_WORK.txt           Shared current Agent file/task reservation register.
 definitions/
 ------------
 schemas/                  Machine-readable Kernel and future definition schemas.
+flows/                    Reusable declared workflow definitions.
 
 Future code folders
 -------------------

@@ -4,6 +4,7 @@
 
 - [x] Repository guide, architecture, Agent rules, version/branch/release policy.
 - [x] Kernel, plugin, definition, vocabulary, GUI, storage, quality, and migration specifications.
+- [x] Six-stage task workflow specification, schemas, and reusable JSON flow definition.
 - [ ] Approve documentation baseline.
 
 ## Phase 1 — Kernel proof

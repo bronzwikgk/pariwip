@@ -1,5 +1,9 @@
 # Pari WIP Changelog
 
+## 2026-12-14 - Six-stage task workflow foundation
+
+- Added the task-workflow specification, machine-readable schema shapes, and reusable Pari delivery-flow definition.
+
 ## 2026-12-14 — Documentation standardization
 
 - Renamed all active V12 specifications to the `PARI_V12_<SUBJECT>.md` convention.

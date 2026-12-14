@@ -17,6 +17,7 @@
 | Storage/hosts | `docs/PARI_V12_STORAGE_AND_ADAPTER_POLICY.md` |
 | Quality | `docs/PARI_V12_QUALITY_AND_TEST_POLICY.md` |
 | Compatibility | `docs/PARI_V12_MIGRATION_AND_COMPATIBILITY.md` |
+| Task workflow | `docs/PARI_V12_TASK_WORKFLOW_SPEC.md` |
 | History | `CHANGELOG.md` |
 
 A material code change updates its authority document, tests/evidence, index where needed, and changelog in the same change set.
