@@ -1,5 +1,9 @@
 # Pari WIP Changelog
 
+## 2026-12-18 - Organisation HR operations specification
+
+- Added the reference scope for organisation, HR, attendance, payroll inputs, expenses, reimbursements, processes, and operations.
+
 ## 2026-12-14 - Six-stage task workflow foundation
 
 - Added the task-workflow specification, machine-readable schema shapes, and reusable Pari delivery-flow definition.

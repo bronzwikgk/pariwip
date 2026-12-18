@@ -9,6 +9,7 @@ This is the authority for what this repository actually contains.
 | V12 plugin specification | Documented | No plugin runtime code exists yet. |
 | Kernel JSON schemas | Implemented foundation | Request, command, action, plugin, rule, flow, and result shapes are defined; runtime enforcement is not implemented. |
 | Task workflow definitions | Implemented foundation | Task, stage-gate, and workflow-profile schema shapes plus the reusable six-stage JSON flow exist; runtime enforcement is not implemented. |
+| Organisation HR operations specification | Documented | Scope and delivery increments exist; a V12 reference application is not implemented in this repository. |
 | Semantic GUI policy | Documented | No V12 CSS/template/runtime implementation exists in this repository yet. |
 | Storage/adapter policy | Documented | No V12 adapter implementation exists in this repository yet. |
 | Multi-Agent coordination register | Implemented foundation | Shared active-work register exists; no automated lock/assignment service exists. |
